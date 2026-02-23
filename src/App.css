@@ -1,0 +1,54 @@
+#root {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.container h1,
+.container h2 {
+  margin-top: 0;
+}
+
+.formulario {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.formulario label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+.formulario input {
+  border: 1px solid #b4b4b4;
+  border-radius: 8px;
+  padding: 0.65rem 0.75rem;
+  font-size: 1rem;
+  background: #fff;
+  color: #1f1f1f;
+}
+
+.formulario button {
+  justify-self: start;
+  margin-top: 0.35rem;
+}
+
+.resultado {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.resultado p {
+  margin: 0.35rem 0;
+}
